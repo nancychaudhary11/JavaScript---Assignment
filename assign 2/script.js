@@ -69,8 +69,3 @@ if (a < 90 && b < 90 && c < 90) {
 } else {
     console.log("Right Triangle");
 }
-
-//Q5 :
-
-
-
