@@ -59,12 +59,4 @@ This repository contains solutions to basic JavaScript programming questions usi
 * `Math.max()`
 * Console Output (`console.log()`)
 
-## ▶️ How to Run
-
-1. Open the JavaScript file in a browser environment or an online JavaScript editor.
-2. Enter the required inputs when prompted.
-3. View the output in the browser console.
-
----
-
 **Author:** Nancy Chaudhary
